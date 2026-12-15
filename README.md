@@ -8,6 +8,6 @@ Goal: To identify the most effective marketing approach for MetaBalance by evalu
 
 | Project | Tools & Libraries | Project Type  | Algorithms | Data Source |
 | --- | --- | --- | --- | --- |
-| [Malvica Health - marketing MetaBalance](https://github.com/mkanki/MALVICA_HEALTH_AB_TESTING.git) | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn| A/B Testing | Hypothesis Testing, Two-Sample Statistical Tests, Conversion Rate Analysis, Treatment Effect Estimation| Synthetic Data |
+| Malvica Health - marketing MetaBalance | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn| A/B Testing | Hypothesis Testing, Two-Sample Statistical Tests, Conversion Rate Analysis, Treatment Effect Estimation| Synthetic Data |
 
 Project Outcome: The results indicate comparable purchase conversion rates and revenue outcomes between the doctor-led and YouTube influencer-led advertising strategies. Despite higher expenditure, the doctor-led campaign did not deliver a meaningful improvement in performance, suggesting that influencer-led advertising may offer a more cost-effective marketing approach. The findings provide Malvica Health with data-driven insights to identify cost-effective advertising strategies, optimise marketing investment decision making and support future customer engagement initiatives and long-term commercial performance.
